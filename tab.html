@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form id="form-ajout-livre">
+            <label for="titre">Titre :</label>
+            <input type="text" id="titre" name="titre" required><br><br>
+            <label for="auteur">Auteur :</label>
+            <input type="text" id="auteur" name="auteur" required><br><br>
+            <label for="annee">Année :</label>
+            <input type="number" id="annee" name="annee" required><br><br>
+            <button type="submit">Ajouter à la bibliothèque</button>
+    </form>
+<hr>
+<h2>Liste des Livres</h2>
+<p id="message-stat">Nombre total de livres : 0</p>
+<table id="table-livres">
+    <thead>
+        <tr>
+            <th>Titre</th>
+            <th>Auteur</th>
+            <th>Année</th>
+        </tr>
+    </thead>
+    <tbody>
+    </tbody>
+</table>
+<script src="JS/tp.js"></script>
+</body>
+</html>
